@@ -37,6 +37,8 @@ A curated list of awesome tools, projects, and resources built by Sri Lankan dev
 
 - **[Developer Portfolio Template](https://github.com/deathlegionteamlk/developer-portfolio-template)** - React + TypeScript + Tailwind portfolio
 - **[Legion Mobile Sandbox](https://github.com/deathlegionteamlk/legion-mobile-sandbox)** - Mobile sandbox environment
+- [NIC Info](https://nicinfo.vercel.app/) - Free, client-side Sri Lankan National Identity Card (NIC) decoder that extracts date of birth, age, and gender from both 9-digit and 12-digit formats. ([Source](https://github.com/pubudutharanga/NIC-Info))
+
 
 ## Security Tools
 
