@@ -21,6 +21,7 @@ A curated list of awesome tools, projects, and resources built by Sri Lankan dev
 
 - **[DeepFaceReal-Physics](https://github.com/deathlegionteamlk/DeepFaceReal-Physics)** - Real-time deepfake with body tracking, physics simulation, and LLM integration
 - **[LEGIONHBT](https://github.com/deathlegionteamlk/legionhbt)** - Autonomous AI Pentesting Ecosystem
+-  **[Sel Lipi OCR](https://github.com/HasinduSanahas/sel-lipi-ocr)** - ML research experiment reading ancient Sri Lankan stone inscriptions and Sinhala handwriting
 
 ## Game Development
 
